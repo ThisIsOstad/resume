@@ -1,27 +1,26 @@
 # My Resume
 
-This repository contains the source code and content of my resume. It is created using LuaLaTeX compiler on [Overleaf](https://www.overleaf.com) and using [AltaCV](https://github.com/liantze/AltaCV) document class as the starting point. I customized the class and renamed it to `resume` to simplify and meet my specific needs.
+The source for my resume, built with LuaLaTeX and based on [AltaCV](https://github.com/liantze/AltaCV). The custom document class is stored in `resume.cls`.
 
 ## Preview
 
-To see the rendered version of my resume, visit the [PDF file](resume.pdf).
+View the rendered resume at [resume.pdf](resume.pdf).
 
 ## Usage
 
-1. Clone or download this repository.
+Clone the repository:
 
 ```shell
 git clone https://github.com/MoradiDavijani/resume.git
+cd resume
 ```
 
-2. Optionaly, you can upload the files to [Overleaf](https://www.overleaf.com) if you do not have the LuaLatex compiler set up on your local machine. It is free to use for personal projects and has a live preview feature which is very helpful.
+Edit `resume.tex` and the files in `sections/`, then build with LuaLaTeX:
 
-3. Customize the resume by editing the source code files (`resume.tex`, and the files in `sections` folder) with your own information.
-
-4. Build the resume using LuaLaTeX or on [Overleaf](https://www.overleaf.com) to generate the PDF output.
-
-5. Optionally, you can modify the styling and layout by adjusting the resume class options and the associated style files (resume.cls).
+```shell
+lualatex -shell-escape resume.tex
+```
 
 ## License
 
-This resume template is licensed under the MIT License. Feel free to use, modify, and distribute the template according to the terms of the license.
+Licensed under the MIT License. You are free to use, modify, and distribute this template.
